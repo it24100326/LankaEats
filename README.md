@@ -36,17 +36,17 @@ A complete full-stack mobile food ordering application built with **React Native
 
 ```
 LankaEats_WMT/
-  ├── LankaEats/          ← React Native Expo Frontend
-  └── LankaEatsBackend/   ← Node.js + Express + MongoDB Backend
+  ├── frontend/          ← React Native Expo Frontend
+  └── backend/   ← Node.js + Express + MongoDB Backend
 ```
 
 ---
 
-## 🚀 Backend Setup (`LankaEatsBackend`)
+## 🚀 Backend Setup (`backend`)
 
 ### 1. Install Dependencies
 ```bash
-cd LankaEatsBackend
+cd backend
 npm install
 ```
 
@@ -77,11 +77,11 @@ Server runs at: `http://localhost:5000`
 
 ---
 
-## 📱 Frontend Setup (`LankaEats`)
+## 📱 Frontend Setup (`frontend`)
 
 ### 1. Install Dependencies
 ```bash
-cd LankaEats
+cd frontend
 npm install
 ```
 
@@ -165,7 +165,7 @@ Scan QR code with **Expo Go** app on your phone.
 
 ## ☁️ Deployment (Render)
 
-1. Push `LankaEatsBackend/` to GitHub
+1. Push `backend/` to GitHub
 2. Create a new **Web Service** on [render.com](https://render.com)
 3. Set **Build Command**: `npm install`
 4. Set **Start Command**: `node server.js`
